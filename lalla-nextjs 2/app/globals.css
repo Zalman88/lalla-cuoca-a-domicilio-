@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg:#FFF9D4; --ink:#2C2C2C; }
+html { scroll-behavior:smooth; }
+body { background:var(--bg); color:var(--ink); @apply antialiased; }
+.container { @apply max-w-[1100px] mx-auto px-5; }
+.btn { @apply inline-block rounded-full px-6 py-3 font-semibold transition; }
+.btn-brand { @apply bg-brand text-white shadow-soft hover:brightness-110; }
+.card { @apply bg-white rounded-xl shadow-soft p-6 transition hover:-translate-y-1; }
+header.header-blur { @apply sticky top-0 z-50 bg-cream/70 border-b border-black/5 backdrop-saturate-150 backdrop-blur; }
